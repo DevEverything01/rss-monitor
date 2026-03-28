@@ -1,0 +1,17 @@
+{
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "feeds": [
+    {
+      "name": "NodeSeek",
+      "url": "https://rss.nodeseek.com/",
+      "enabled": true,
+      "categories": [],
+      "keywords": ["优惠", "免费", "白嫖", "0元"]
+    }
+  ],
+  "check_interval": 120,
+  "max_items_per_check": 50
+}
